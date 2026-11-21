@@ -1,1 +1,1 @@
-
+pandas, numpy, matplotlib, scikit-fuzzy
