@@ -26,7 +26,7 @@ Daily KSE100 data, 1 Jan 2004 to 2 Aug 2024. Accessed 8 November 2026.
 ## Setup
 1. Clone the repository.
 2. Install dependencies: `pip install -r requirements.txt`
-3. [Run instructions to be added once the system is complete]
+3. Run on terminal `python src/run_experiments.py`
 
 ## Team
 - Insha Rukhsar
@@ -34,4 +34,4 @@ Daily KSE100 data, 1 Jan 2004 to 2 Aug 2024. Accessed 8 November 2026.
 - Noor e Sehr Ali
 
 ## Status
-Data cleaning complete. [Update as phases finish]
+Complete
