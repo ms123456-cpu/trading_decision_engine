@@ -52,7 +52,7 @@ The run takes under a minute. It prints the train and test results, and saves th
 See the report for the full analysis and limitations.
 
 ## AI Assistance
-The code, report and slides were developed with the help of an AI assistant (Claude, by Anthropic). The team ran the code on the real data and checked the outputs.
+The code was developed with the help of an AI assistant (Claude, by Anthropic). The team ran the code on the real data and checked the outputs.
 
 ## Team
 - Insha Rukhsar
