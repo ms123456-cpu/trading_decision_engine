@@ -1,0 +1,5 @@
+,total_return_%,sharpe,max_drawdown_%,win_rate_%,n_trades
+Buy and hold,718.84,0.788,-69.28,,1
+RSI rule,3.17,0.078,-59.54,90.7,1620
+Fuzzy + rules (untuned),253.69,0.808,-31.37,75.4,125
+Fuzzy + rules + annealing (tuned),417.17,0.877,-41.1,78.4,119
